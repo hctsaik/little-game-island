@@ -1,5 +1,5 @@
 // Only keep this app's static files, never a redirect, sign-in page or API response.
-const cacheName = 'little-game-island-80bc32a578616927'
+const cacheName = 'little-game-island-cf97f34208947ad6'
 const appURL = new URL('./', self.registration.scope).href
 const files = ['./', 'manifest.webmanifest', 'app-192.png', 'app-512.png', 'touch.png'].map(
   (path) => new URL(path, appURL).href,
