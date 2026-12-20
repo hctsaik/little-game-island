@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "version": 1,
+  "units": [
+    {
+      "id": "3-1",
+      "games": ["pairs"],
+      "title": "天氣",
+      "name": "The Big Wind",
+      "words": [
+        { "en": "sunny", "zh": "晴朗的", "pic": "☀️" },
+        { "en": "cloudy", "zh": "多雲的", "pic": "☁️" },
+        { "en": "rainy", "zh": "下雨的", "pic": "🌧️" },
+        { "en": "windy", "zh": "風大的", "pic": "🌬️" },
+        { "en": "hot", "zh": "炎熱的", "pic": "🥵" },
+        { "en": "cold", "zh": "寒冷的", "pic": "🥶" }
+      ]
+    },
+    {
+      "id": "3-2",
+      "games": ["pairs"],
+      "title": "時間",
+      "name": "Going Back Home",
+      "words": [
+        { "en": "fifteen", "zh": "十五", "pic": "15" },
+        { "en": "twenty", "zh": "二十", "pic": "20" },
+        { "en": "twenty-five", "zh": "二十五", "pic": "25" },
+        { "en": "thirty", "zh": "三十", "pic": "30" },
+        { "en": "forty", "zh": "四十", "pic": "40" },
+        { "en": "fifty", "zh": "五十", "pic": "50" }
+      ]
+    },
+    {
+      "id": "3-3",
+      "games": ["lost", "pairs", "room"],
+      "title": "文具",
+      "name": "Be Honest",
+      "words": [
+        { "en": "pencil", "zh": "鉛筆", "pic": "✏️" },
+        { "en": "book", "zh": "書本", "pic": "📘" },
+        { "en": "eraser", "zh": "橡皮擦", "pic": "" },
+        { "en": "ruler", "zh": "尺", "pic": "📏" },
+        { "en": "marker", "zh": "彩色筆", "pic": "🖍️" },
+        { "en": "pen", "zh": "原子筆", "pic": "🖊️" }
+      ]
+    },
+    {
+      "id": "3-4",
+      "games": ["room", "pairs"],
+      "title": "位置",
+      "name": "Earthquake Drill",
+      "words": [
+        { "en": "in", "zh": "在裡面", "pic": "📥" },
+        { "en": "on", "zh": "在上面", "pic": "⬆️" },
+        { "en": "under", "zh": "在下面", "pic": "⬇️" },
+        { "en": "box", "zh": "箱子", "pic": "📦" },
+        { "en": "chair", "zh": "椅子", "pic": "🪑" },
+        { "en": "desk", "zh": "書桌", "pic": "" }
+      ]
+    },
+    {
+      "id": "4-1",
+      "games": ["pairs"],
+      "title": "房間",
+      "name": "A Dollhouse for Jello",
+      "words": [
+        { "en": "bedroom", "zh": "臥室", "pic": "🛏️" },
+        { "en": "bathroom", "zh": "浴室", "pic": "🛁" },
+        { "en": "kitchen", "zh": "廚房", "pic": "🍳" },
+        { "en": "dining room", "zh": "飯廳", "pic": "🍽️" },
+        { "en": "living room", "zh": "客廳", "pic": "🛋️" }
+      ]
+    },
+    {
+      "id": "4-2",
+      "games": ["pairs"],
+      "title": "動作",
+      "name": "A Video Call from Boka",
+      "words": [
+        { "en": "running", "zh": "正在跑步", "pic": "🏃" },
+        { "en": "reading", "zh": "正在閱讀", "pic": "📖" },
+        { "en": "writing", "zh": "正在寫字", "pic": "✍️" },
+        { "en": "cooking", "zh": "正在煮飯", "pic": "🍳" },
+        { "en": "eating", "zh": "正在吃東西", "pic": "😋" },
+        { "en": "sleeping", "zh": "正在睡覺", "pic": "😴" }
+      ]
+    },
+    {
+      "id": "4-3",
+      "games": ["pairs", "lost"],
+      "title": "午餐",
+      "name": "Let’s Have Lunch",
+      "words": [
+        { "en": "a hamburger", "zh": "一個漢堡", "pic": "🍔" },
+        { "en": "two hamburgers", "zh": "兩個漢堡", "pic": "🍔🍔" },
+        { "en": "a hot dog", "zh": "一份熱狗", "pic": "🌭" },
+        { "en": "two hot dogs", "zh": "兩份熱狗", "pic": "🌭🌭" },
+        { "en": "water", "zh": "水", "pic": "💧" },
+        { "en": "milk", "zh": "牛奶", "pic": "🥛" },
+        { "en": "juice", "zh": "果汁", "pic": "🧃" },
+        { "en": "ice cream", "zh": "冰淇淋", "pic": "🍦" }
+      ]
+    },
+    {
+      "id": "4-4",
+      "games": ["pairs", "lost"],
+      "title": "動物",
+      "name": "At the Zoo",
+      "words": [
+        { "en": "bears", "zh": "熊", "pic": "🐻" },
+        { "en": "monkeys", "zh": "猴子", "pic": "🐒" },
+        { "en": "lions", "zh": "獅子", "pic": "🦁" },
+        { "en": "zebras", "zh": "斑馬", "pic": "🦓" },
+        { "en": "tigers", "zh": "老虎", "pic": "🐯" }
+      ]
+    }
+  ]
+}
