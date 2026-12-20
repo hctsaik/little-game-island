@@ -1,0 +1,25 @@
+{
+  "name": "小小遊戲島",
+  "short_name": "小小遊戲島",
+  "lang": "zh-Hant-TW",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#76d9fb",
+  "theme_color": "#6bd3f8",
+  "icons": [
+    {
+      "src": "app-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "app-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
